@@ -1,6 +1,6 @@
 # Rules
 
-## ETS1001: Invalid visibility modifier
+## EEG1001: Invalid visibility modifier
 
 ### Category
 Usage
@@ -63,7 +63,7 @@ internal Compliant3
 }
 ```
 
-## ETS1002: Invalid backing type
+## EEG1002: Invalid backing type
 
 ### Category
 Usage
@@ -100,7 +100,7 @@ internal enum Compliant2 : uint
 }
 ```
 
-## ETS1003: Invalid nesting type
+## EEG1003: Invalid nesting type
 
 ### Category
 Usage
@@ -149,7 +149,7 @@ internal enum Compliant2
 }
 ```
 
-## ETS1004: Multiple nesting type
+## EEG1004: Multiple nesting type
 
 ### Category
 Usage
