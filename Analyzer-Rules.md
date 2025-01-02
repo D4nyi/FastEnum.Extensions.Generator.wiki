@@ -207,3 +207,29 @@ public sealed class ExampleClass
     }
 }
 ```
+
+## EEG1005: Empty enum
+
+### Category
+Usage
+
+### Description
+Extension generation is skipped, because it has no defined members
+
+### Action
+Please define at least one member to get a generation output.
+
+### Non-compliant code
+```csharp
+public enum NonCompliant
+{
+}
+```
+
+#### Compliant code
+```csharp
+public enum Compliant
+{
+    None = 0
+}
+```
